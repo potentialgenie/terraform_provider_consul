@@ -1,4 +1,5 @@
 ui = true
+primary_datacenter = "dc1"
 
 limits = {
     http_max_conns_per_client = -1
@@ -13,3 +14,5 @@ acl = {
         master = "master-token"
     }
 }
+
+retry_join_wan = ["127.0.0.1:8307"]
